@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o Fernando 👋
 
-<!--
-**fernandonaum/fernandonaum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Computação na **Universidade Federal do Amazonas (UFAM)**, em Manaus.
+Cofundador e diretor de marketing da **Tupã**, empresa júnior de computação da UFAM.
 
-Here are some ideas to get you started:
+- 💻 Linguagens: C, C++, Python, Go
+- 🧠 Interesses: inteligência artificial, estruturas de dados e algoritmos
+- 🌎 Inglês avançado
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+
+- **[MiniPlayer](https://github.com/fernandonaum/MiniPlayer)** — reprodutor de músicas simulado em C, com lista encadeada, pilha e fila implementadas do zero.
+- **[Sudoku com IA](https://github.com/fernandonaum/trabalho3-sudoku)** — Sudoku 4×4 com LTN, LBM e reparo MaxSAT em Python/PyTorch.
+- **[Mundo dos Blocos](https://github.com/fernandonaum/mundo-dos-blocos-sat)** — planejamento no Mundo dos Blocos modelado em lógica e resolvido com SAT.
+
+📫 [LinkedIn](https://linkedin.com/in/fernandonaum) · fernando.nandfer@gmail.com
